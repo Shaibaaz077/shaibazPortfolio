@@ -1,8 +1,7 @@
 import type { Metadata } from "next";
 import type { ReactNode } from "react";
 import { PortfolioProvider } from "@/lib/store";
-// @ts-expect-error Next.js handles global CSS imports at build time.
-import "./global.css";
+import "./globals.css";
 
 export const metadata: Metadata = {
   title: "Mohd Shaibaaz — Frontend Developer (React.js / Next.js)",
