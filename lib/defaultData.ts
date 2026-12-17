@@ -10,10 +10,10 @@ export const defaultData: PortfolioData = {
     location: "Hyderabad, India",
     phone: "+91 9912083946",
     email: "mohdshaibaaz077@gmail.com",
-    linkedin: "",
-    github: "",
+    linkedin: "https://www.linkedin.com/in/mohd-shaibaaz-6b275027a/",
+    github: "https://github.com/dashboard",
     stats: [
-      { id: "s1", value: "5+", label: "Deployed projects" },
+      { id: "s1", value: "4+", label: "Deployed projects" },
       { id: "s2", value: "10+", label: "Reusable components" },
       { id: "s3", value: "100+", label: "Cryptos tracked live" },
       { id: "s4", value: "3 mo", label: "Industry internship" },
@@ -63,9 +63,9 @@ export const defaultData: PortfolioData = {
       description:
         "Production-ready dashboard enabling real-time AI content generation and saved query history per user. Integrated Groq API for generation and Clerk for secure authentication, with usage-analytics charts visualizing weekly API consumption trends.",
       tech: ["Next.js", "TypeScript", "Tailwind CSS", "shadcn/ui", "Groq API", "Clerk"],
-      liveUrl: "",
-      githubUrl: "",
-      imageUrl: "",
+      liveUrl: "https://ai-dashboard-tawny-eight.vercel.app/",
+      githubUrl: "https://github.com/Shaibaaz077/Ai-Dashboard",
+      imageUrl: "/projectsImgs/Falcon-Ai.webp",
     },
     {
       id: "p2",
@@ -74,9 +74,9 @@ export const defaultData: PortfolioData = {
       description:
         "Real-time tracking interface monitoring 100+ cryptocurrencies with live REST API price updates, Redux state management and a fully responsive layout.",
       tech: ["React.js", "Redux", "Tailwind CSS", "REST API"],
-      liveUrl: "",
-      githubUrl: "",
-      imageUrl: "",
+      liveUrl: "https://ccryptocurrencytracker.netlify.app/",
+      githubUrl: "https://github.com/Shaibaaz077/cryptotracker",
+      imageUrl: "/projectsImgs/Crypto.webp",
     },
     {
       id: "p3",
@@ -85,9 +85,9 @@ export const defaultData: PortfolioData = {
       description:
         "Responsive restaurant website delivered during the AceAI internship, built with React.js, Redux and Tailwind CSS.",
       tech: ["React.js", "Redux", "Tailwind CSS"],
-      liveUrl: "",
-      githubUrl: "",
-      imageUrl: "",
+      liveUrl: "https://seaside-bake.netlify.app/",
+      githubUrl: "https://github.com/Shaibaaz077/seaside-bake",
+      imageUrl: "/public/projectsImgs/SeaSide.webp",
     },
     {
       id: "p4",
@@ -96,9 +96,9 @@ export const defaultData: PortfolioData = {
       description:
         "Built and optimized the company website with React.js and Tailwind CSS, delivering a consistent, responsive UI across devices.",
       tech: ["React.js", "Tailwind CSS"],
-      liveUrl: "",
-      githubUrl: "",
-      imageUrl: "",
+      liveUrl: "https://brilliant-seahorse-dc1e0f.netlify.app/",
+      githubUrl: "https://github.com/Shaibaaz077/ace-ai",
+      imageUrl: "/projectsImgs/Ace-ai.webp",
     },
   ],
 };
