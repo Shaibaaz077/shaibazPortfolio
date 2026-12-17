@@ -87,7 +87,7 @@ export const defaultData: PortfolioData = {
       tech: ["React.js", "Redux", "Tailwind CSS"],
       liveUrl: "https://seaside-bake.netlify.app/",
       githubUrl: "https://github.com/Shaibaaz077/seaside-bake",
-      imageUrl: "/public/projectsImgs/SeaSide.webp",
+      imageUrl: "/projectsImgs/SeaSide.webp",
     },
     {
       id: "p4",
